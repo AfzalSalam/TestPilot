@@ -2,7 +2,9 @@
 
 Define API tests, run them in parallel on background workers, and get an automatic **regression report** comparing each run with the previous one: new failures, fixes, and statistically-judged slowdowns. Includes scheduling, OpenAPI import, team roles and a CI endpoint for GitHub Actions.
 
-**Stack:** FastAPI · PostgreSQL · SQLAlchemy 2 · Alembic · HTTPX · Celery + Redis · Pytest · Docker Compose · GitHub Actions · React + TypeScript (Vite)
+**Stack:** FastAPI · PostgreSQL · SQLAlchemy 2 · Alembic · HTTPX · Celery + Redis · Pytest · Docker Compose · GitHub Actions · React + TypeScript (Vite) · Supabase Auth
+
+**Live App:** [https://test-pilot-swart.vercel.app](https://test-pilot-swart.vercel.app) · **API Docs:** [https://testpilot-9ia8.onrender.com/docs](https://testpilot-9ia8.onrender.com/docs) *(Render free tier may take ~30s on first wake)*
 
 ## Quick start (Docker)
 
