@@ -7,6 +7,7 @@ import { BrowserRouter } from "react-router-dom";
 import App from "./App";
 import { AuthProvider } from "./auth/AuthContext";
 import { ErrorBoundary } from "./components/ErrorBoundary";
+import { ServerWakeupGate } from "./components/ServerWakeupGate";
 import { ToastProvider } from "./components/ui/overlays";
 import "./styles/tokens.css";
 import "./styles/base.css";
@@ -30,9 +31,11 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
       <QueryClientProvider client={queryClient}>
         <BrowserRouter>
           <ToastProvider>
-            <AuthProvider>
-              <App />
-            </AuthProvider>
+            <ServerWakeupGate>
+              <AuthProvider>
+                <App />
+              </AuthProvider>
+            </ServerWakeupGate>
           </ToastProvider>
         </BrowserRouter>
       </QueryClientProvider>
